@@ -1,0 +1,41 @@
+"""Simulation of the attention softmax-scale resolution mechanism."""
+
+from .core import (
+    Metrics,
+    Trial,
+    evaluate,
+    gain_trial,
+    gained_logits,
+    grad_signal,
+    half_mass_scale,
+    implied_margin,
+    make_trials,
+    optimal_scale,
+    p_relevant_equal,
+    p_top_equal,
+    required_scale,
+    resolution,
+    scale_grid,
+    softmax_weights,
+    unit_vector,
+)
+
+__all__ = [
+    "Metrics",
+    "Trial",
+    "evaluate",
+    "gain_trial",
+    "gained_logits",
+    "grad_signal",
+    "half_mass_scale",
+    "implied_margin",
+    "make_trials",
+    "optimal_scale",
+    "p_relevant_equal",
+    "p_top_equal",
+    "required_scale",
+    "resolution",
+    "scale_grid",
+    "softmax_weights",
+    "unit_vector",
+]
